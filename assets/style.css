@@ -1,0 +1,71 @@
+/* ================================
+   AI Diabetes Prediction App Style
+   ================================ */
+
+/* Main app background */
+.stApp {
+    background: linear-gradient(135deg, #eef7ff 0%, #f8fbff 100%);
+}
+
+/* Main title */
+h1 {
+    color: #0f4c81;
+    text-align: center;
+    font-weight: 800;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #145374;
+    font-weight: 700;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0f4c81;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Metric cards */
+[data-testid="metric-container"] {
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #d6eaf8;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    height: 55px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(90deg, #0f4c81, #1687a7);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg, #1687a7, #0f4c81);
+    color: white;
+}
+
+/* Input boxes */
+div[data-baseweb="input"] {
+    border-radius: 10px;
+}
+
+/* Success, warning, error boxes */
+.stAlert {
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}
